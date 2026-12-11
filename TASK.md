@@ -46,7 +46,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [x] Tự kiểm RACI: mỗi dòng **đúng 1 A** (A phải là người, AI không bao giờ là A), **ít nhất 1 R**; việc nội bộ thì R & A thuộc team; quyết định bên ngoài thì stakeholder làm A (ghi rõ cần xác nhận); phân biệt rõ C (hỏi trước) và I (báo sau). — *Huy soạn, đã chốt*
 3. **Điều phối Bài 4 & Chốt repo:**
    - [x] Dẫn dắt thảo luận 10 phút khi nhóm so điểm Team Health, chọn chỗ lệch lớn nhất và thống nhất ưu tiên. — *đã tổng hợp đủ điểm 3 người và chốt chỗ lệch lớn nhất trong Bài 4*
-   - [x] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `main` và báo các thành viên nộp link lên LMS. — *đã rà đủ 4 bài và TEAM.md, không có secrets; sẵn sàng chờ Huy chạy lại QA cuối và cả nhóm nộp LMS*
+   - [x] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `main` và báo các thành viên nộp link lên LMS. — *đã rà đủ 4 bài và TEAM.md, không có secrets; đã hoàn tất QA cuối cùng Huy; sẵn sàng để cả 3 thành viên nộp link lên LMS*
 
 ---
 
@@ -79,7 +79,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [x] **Team Topologies (4đ):** Gọi đúng loại team (`stream-aligned`, `platform`, `enabling`, hoặc `complicated-subsystem`), giải thích vì sao phù hợp, nêu rõ *mục tiêu team sở hữu* (gồm **đầu ra** và **phạm vi trách nhiệm**).
    - [x] **Thứ tự bổ sung 3 vị trí (9đ):** Lập bảng xếp thứ tự 1, 2, 3; chọn rõ hình thức (**tự tuyển / thuê ngoài / hợp tác**) và giải thích vì sao vị trí đó cần ở đúng thứ tự đã chọn.
 3. **QA & Đồng bộ logic toàn bài (theo [`RUBRIC.md`](RUBRIC.md)):**
-   - [x] Kiểm tra chéo 4 bài để các vai trò khớp nhau xuyên suốt: Stakeholder ở **Bài 1** ↔ Người trong RACI ở **Bài 2** ↔ Vai trò có/thiếu ở **Bài 3** ↔ Vị trí hỗ trợ/năng lực ở **Bài 4**. — *Bài 1–3 đã khớp; Bài 4 rà lại khi có đủ điểm*
+   - [x] Kiểm tra chéo 4 bài để các vai trò khớp nhau xuyên suốt: Stakeholder ở **Bài 1** ↔ Người trong RACI ở **Bài 2** ↔ Vai trò có/thiếu ở **Bài 3** ↔ Vị trí hỗ trợ/năng lực ở **Bài 4**. — *đã khớp đủ Bài 1–4 và TEAM.md (xem qa-checklist-huy.md)*
    - [x] Kiểm tra giới hạn định dạng (Bài 1: 1 trang/ảnh; Bài 2 pitch: <= nửa trang; Bài 3: 1 trang/slide; Bài 4: 1 trang) và nhắc các thành viên hoàn thiện đủ `TEAM.md`.
 
 ---
@@ -117,7 +117,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ## 6. Tình trạng & việc còn thiếu (cập nhật 11/12/2026)
 
-**Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và toàn bộ Bài 4 sau khi có đủ điểm 3 người), đã nằm trên `main`. **Cả 3 thành viên đã hoàn thành phần cá nhân, TEAM.md và đủ 4 bài nhóm.** Chỉ còn các việc xác nhận/QA cuối trước khi nộp LMS:
+**Toàn bộ bài nhóm và phần cá nhân đã hoàn thiện 100%** (README, TEAM.md, Bài 1–4, SUBMISSION.md và QA cuối của Huy), đã nằm trên `main`. Chỉ còn bước mỗi cá nhân tự nộp link repo lên LMS trước 23:59 (UTC+7):
 
 **Vũ Văn Chủ**
 - [x] Xác nhận dòng điểm Team Health trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)

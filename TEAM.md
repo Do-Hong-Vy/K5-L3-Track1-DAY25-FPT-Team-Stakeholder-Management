@@ -35,8 +35,8 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### VuVanChu-2A202603873
 
-- Công việc: phụ trách Bài 1 và Bài 4; chuẩn bị danh sách stakeholder, pitch cá nhân và xác nhận điểm Team Health; rà soát RACI Bài 2 theo rubric. Phần tổng hợp Bài 4 chờ đủ điểm và trao đổi nhóm.
-- Bằng chứng: [danh sách stakeholder và rà RACI](report/working/01-stakeholder-goi-y-chu.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), [điểm Team Health](report/working/04-diem-ca-nhan.md).
+- Công việc: phụ trách Bài 1 và Bài 4; chuẩn bị danh sách stakeholder, pitch cá nhân và xác nhận điểm Team Health; rà soát RACI Bài 2 theo rubric; xác nhận đầu việc "Bản sửa chậm tới người dùng" trong kế hoạch 30 ngày và rà soát bản tổng hợp cuối của [Bài 4](report/team/04-team-health-growth.md) sau khi có đủ điểm 3 thành viên.
+- Bằng chứng: [Bài 1](report/team/01-stakeholder.md), [Bài 4](report/team/04-team-health-growth.md), [danh sách stakeholder và rà RACI](report/working/01-stakeholder-goi-y-chu.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), [điểm Team Health](report/working/04-diem-ca-nhan.md).
 - Điều rút ra từ rà soát: cần xác định đúng người có quyền quyết định và người thực hiện trong RACI; chất lượng chatbot phải được kiểm thử bằng đáp án do chuyên viên nghiệp vụ duyệt trước khi mở pilot.
 
 ### DaoQuangHuy-2A202603642
