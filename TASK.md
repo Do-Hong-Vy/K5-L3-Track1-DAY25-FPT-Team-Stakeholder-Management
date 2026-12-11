@@ -46,7 +46,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [x] Tự kiểm RACI: mỗi dòng **đúng 1 A** (A phải là người, AI không bao giờ là A), **ít nhất 1 R**; việc nội bộ thì R & A thuộc team; quyết định bên ngoài thì stakeholder làm A (ghi rõ cần xác nhận); phân biệt rõ C (hỏi trước) và I (báo sau). — *Huy soạn, đã chốt*
 3. **Điều phối Bài 4 & Chốt repo:**
    - [x] Dẫn dắt thảo luận 10 phút khi nhóm so điểm Team Health, chọn chỗ lệch lớn nhất và thống nhất ưu tiên. — *đã tổng hợp đủ điểm 3 người và chốt chỗ lệch lớn nhất trong Bài 4*
-   - [x] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `master` và báo các thành viên nộp link lên LMS. — *đã rà đủ 4 bài và TEAM.md, không có secrets; sẵn sàng chờ Huy chạy lại QA cuối và cả nhóm nộp LMS*
+   - [x] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `main` và báo các thành viên nộp link lên LMS. — *đã rà đủ 4 bài và TEAM.md, không có secrets; sẵn sàng chờ Huy chạy lại QA cuối và cả nhóm nộp LMS*
 
 ---
 
@@ -104,9 +104,9 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 - Pull mới nhất trước khi làm:
   ```bash
-  git pull origin master
+  git pull origin main
   ```
-- Để tránh đụng độ trên các file dùng chung (`TEAM.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`), nên tạo nhánh riêng theo thành viên rồi gộp vào `master`, hoặc nhắn nhóm trước khi sửa file chung:
+- Để tránh đụng độ trên các file dùng chung (`TEAM.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`), nên tạo nhánh riêng theo thành viên rồi gộp vào `main`, hoặc nhắn nhóm trước khi sửa file chung:
   - Thành viên 1 (Đỗ Hồng Vỹ): `feat/vy-setup-bai2`
   - Thành viên 2 (Vũ Văn Chủ): `feat/chu-bai1-bai4`
   - Thành viên 3 (Đào Quang Huy): `feat/huy-bai3-qa`
@@ -117,7 +117,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ## 6. Tình trạng & việc còn thiếu (cập nhật 11/12/2026)
 
-**Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và toàn bộ Bài 4 sau khi có đủ điểm 3 người), đã nằm trên `master`. **Cả 3 thành viên đã hoàn thành phần cá nhân, TEAM.md và đủ 4 bài nhóm.** Chỉ còn các việc xác nhận/QA cuối trước khi nộp LMS:
+**Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và toàn bộ Bài 4 sau khi có đủ điểm 3 người), đã nằm trên `main`. **Cả 3 thành viên đã hoàn thành phần cá nhân, TEAM.md và đủ 4 bài nhóm.** Chỉ còn các việc xác nhận/QA cuối trước khi nộp LMS:
 
 **Vũ Văn Chủ**
 - [x] Xác nhận dòng điểm Team Health trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
@@ -131,7 +131,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 - [x] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md) (cho Phòng CNTT) và lưu danh sách CP1 cá nhân tại [`report/working/01-stakeholder-goi-y-vy.md`](report/working/01-stakeholder-goi-y-vy.md)
 - [x] Điền MSSV `2A202604107` trong bảng thành viên, mục `DoHongVy-2A202604107` và dòng khai báo AI trong [`TEAM.md`](TEAM.md)
 - [x] Xác nhận việc "Đầu vào chốt muộn" được giao cho mình trong kế hoạch 30 ngày
-- [x] Tổng hợp so điểm Team Health, kiểm tra checklist `SUBMISSION.md` và đẩy bản chốt lên `master`
+- [x] Tổng hợp so điểm Team Health, kiểm tra checklist `SUBMISSION.md` và đẩy bản chốt lên `main`
 
 **Cả nhóm**
 - [x] Chốt đề tài *chatbot học vụ* và hoàn thiện đủ 4 bài nhóm + `TEAM.md`, ngày 11/12/2026
