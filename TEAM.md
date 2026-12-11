@@ -1,16 +1,17 @@
 # Thông tin nhóm
 
-- Tên nhóm [điền]
-- Trưởng nhóm và tài khoản GitHub [điền]
-- Tên dự án, mô tả ngắn và giai đoạn hiện tại [điền]
-- Link repo chung của nhóm [điền]
+- Tên nhóm: FPT
+- Trưởng nhóm và tài khoản GitHub: Đỗ Hồng Vỹ (`Do-Hong-Vy`)
+- Tên dự án, mô tả ngắn và giai đoạn hiện tại: [điền]
+- Link repo chung của nhóm: https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Đỗ Hồng Vỹ | [điền] | Trưởng nhóm | Setup dự án, điều phối nhóm, chủ trì Bài 2 (Pitch & RACI), chốt nộp bài |
+| 2 | Vũ Văn Chủ | [điền] | Thành viên | Chủ trì Bài 1 (Stakeholder) & Bài 4 (Team Health & Growth Plan), rà soát Bài 2 |
+| 3 | Đào Quang Huy | [điền] | Thành viên | Chủ trì Bài 3 (Thiết kế AI team), hỗ trợ Bài 1 (kỹ thuật/bảo mật), QA toàn bài |
 
 ## Sử dụng AI
 
@@ -24,7 +25,19 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 Mỗi thành viên thêm một mục theo mẫu sau.
 
-### HoVaTenKhongDau-MSSV
+### DoHongVy-[MSSV]
+
+- Công việc đã làm và phần bài phụ trách [điền]
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
+- Điều đã học hoặc cách áp dụng vào dự án [điền]
+
+### VuVanChu-[MSSV]
+
+- Công việc đã làm và phần bài phụ trách [điền]
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
+- Điều đã học hoặc cách áp dụng vào dự án [điền]
+
+### DaoQuangHuy-[MSSV]
 
 - Công việc đã làm và phần bài phụ trách [điền]
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]

@@ -13,8 +13,8 @@
 | Thành viên | Họ và tên / MSSV | Vai trò | File phụ trách chính (Owner) | Trọng số | Rà soát chéo |
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | **Thành viên 1** | **Đỗ Hồng Vỹ** *(điền MSSV)* | **Trưởng nhóm** · Điều phối & Pitch/RACI | `README.md` (mục Chuẩn bị dự án)<br>`TEAM.md` (thông tin chung & chốt cuối)<br>`report/team/02-pitch-raci.md` (**Bài 2**) | 25đ + Điều phối | Rà soát tổng thể & `SUBMISSION.md` |
-| **Thành viên 2** | *[Điền họ tên - MSSV]* | **Stakeholder & Team Health** | `report/team/01-stakeholder.md` (**Bài 1**)<br>`report/team/04-team-health-growth.md` (**Bài 4**) | 20đ + 20đ | Rà soát `02-pitch-raci.md` (luật RACI) |
-| **Thành viên 3** | *[Điền họ tên - MSSV]* | **Kiến trúc AI Team & QA đồng bộ** | `report/team/03-ai-team.md` (**Bài 3**)<br>Hỗ trợ góc nhìn Kỹ thuật/Bảo mật cho Bài 1 | 25đ + QA | Rà soát logic xuyên suốt Bài 1, 2, 4 theo `RUBRIC.md` |
+| **Thành viên 2** | **Vũ Văn Chủ** *(điền MSSV)* | **Stakeholder & Team Health** | `report/team/01-stakeholder.md` (**Bài 1**)<br>`report/team/04-team-health-growth.md` (**Bài 4**) | 20đ + 20đ | Rà soát `02-pitch-raci.md` (luật RACI) |
+| **Thành viên 3** | **Đào Quang Huy** *(điền MSSV)* | **Kiến trúc AI Team & QA đồng bộ** | `report/team/03-ai-team.md` (**Bài 3**)<br>Hỗ trợ góc nhìn Kỹ thuật/Bảo mật cho Bài 1 | 25đ + QA | Rà soát logic xuyên suốt Bài 1, 2, 4 theo `RUBRIC.md` |
 
 ---
 
@@ -23,7 +23,7 @@
 Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệu cho bài nhóm và đủ bằng chứng chấm điểm cá nhân:
 
 - [ ] **Chốt bối cảnh dự án chung (5 phút đầu):** Thống nhất tên nhóm, tên dự án, việc AI hỗ trợ, người dùng trực tiếp, người quyết định, giai đoạn hiện tại và 1 vấn đề cần xử lý tiếp.
-- [ ] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Thành viên 2 tổng hợp.
+- [ ] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Vũ Văn Chủ (Thành viên 2) tổng hợp.
 - [ ] **CP2 cá nhân ([`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md)):** Mỗi người viết **1 pitch 3 câu** cho một stakeholder *khác* stakeholder chính của bài nhóm.
 - [ ] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người tự chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát.
 - [ ] **Cập nhật [`TEAM.md`](TEAM.md):** Điền đúng Họ tên, MSSV, Vai trò, Phân công; khai báo công cụ AI đã dùng (nếu có) ở bảng **Sử dụng AI**; viết đầy đủ mục **`INDIVIDUAL · Đóng góp cá nhân`** (theo mẫu `HoVaTenKhongDau-MSSV`, dẫn tên file/commit cụ thể).
@@ -50,7 +50,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ---
 
-### Thành viên 2 · Phụ trách Bài 1 & Bài 4
+### Thành viên 2 · Vũ Văn Chủ (Phụ trách Bài 1 & Bài 4)
 
 1. **Chủ trì Bài 1 · Sơ đồ Stakeholder & Chiến lược ([`report/team/01-stakeholder.md`](report/team/01-stakeholder.md) — 20 điểm):**
    - [ ] **Nhận diện (3đ):** Thu thập stakeholder của cả 3 thành viên, lọc còn tối thiểu **6 stakeholder** đại diện đủ các nhóm (người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật).
@@ -58,7 +58,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [ ] **Thái độ & Được/Mất (4đ):** Ghi rõ thái độ (*ủng hộ / trung lập / thận trọng / phản đối*) và được/mất của từng stakeholder.
    - [ ] **Ưu tiên (3đ):** Xác định **Top 2 Champion** và **Top 2 Thận trọng/Blocker** (nếu thực tế chưa đủ 2 thì giải thích rõ dựa trên bối cảnh dự án, không tự bịa).
    - [ ] **Chiến lược & Định dạng (5đ):** Ghi rõ mối lo, hành động cụ thể (gắn với mối lo, tránh chung chung) và thời điểm cho từng người ưu tiên. Gói gọn đúng **1 trang** (hoặc xuất 1 ảnh lưu tại `report/team/01-stakeholder.png` và gắn link vào `.md`).
-   - [ ] Chuyển ngay Top Stakeholder & mối lo chính cho Thành viên 1 làm Bài 2.
+   - [ ] Chuyển ngay Top Stakeholder & mối lo chính cho Đỗ Hồng Vỹ (Thành viên 1) làm Bài 2.
 2. **Chủ trì viết Bài 4 · Team Health & Growth Plan ([`report/team/04-team-health-growth.md`](report/team/04-team-health-growth.md) — 20 điểm):**
    - [ ] **Hiện trạng (6đ):** Sau khi cả 3 người điền `report/working/04-diem-ca-nhan.md`, tính *Điểm trung bình*, khoảng *Thấp–cao*, và ghi chú quan sát cho cả 4 khía cạnh.
    - [ ] **Chênh lệch & Ưu tiên (4đ):** Ghi rõ khía cạnh lệch nhiều nhất, điều nhóm rút ra sau trao đổi và **2–3 điều cần cải thiện** gắn trực tiếp hiện trạng.
@@ -69,10 +69,10 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ---
 
-### Thành viên 3 · Phụ trách Bài 3 & QA đồng bộ toàn bài
+### Thành viên 3 · Đào Quang Huy (Phụ trách Bài 3 & QA đồng bộ toàn bài)
 
 1. **Hỗ trợ Bài 1 ngay đầu giờ:**
-   - [ ] Đề xuất các stakeholder mảng kỹ thuật, dữ liệu, vận hành và bảo mật gửi Thành viên 2 để danh sách Bài 1 bao phủ đủ vai trò theo tiêu chí `CP1.1`.
+   - [ ] Đề xuất các stakeholder mảng kỹ thuật, dữ liệu, vận hành và bảo mật gửi Vũ Văn Chủ (Thành viên 2) để danh sách Bài 1 bao phủ đủ vai trò theo tiêu chí `CP1.1`.
 2. **Chủ trì Bài 3 · Thiết kế AI Team ([`report/team/03-ai-team.md`](report/team/03-ai-team.md) — 25 điểm):**
    - [ ] **Kiến trúc phù hợp (5đ):** Nêu rõ *Giai đoạn dự án*, chọn mô hình (**tập trung / nhúng / kết hợp**) và giải thích cụ thể cả 3 ý: *nhu cầu phối hợp*, *lợi ích mô hình*, *hạn chế cần quản lý*.
    - [ ] **Sơ đồ & Vai trò (7đ):** Vẽ sơ đồ thể hiện vai trò và quan hệ (bằng Mermaid trong `.md` hoặc ảnh/slide tại `report/team/03-ai-team.png/.pdf` kèm link); điền bảng vai trò *hiện có / còn thiếu hiện tại* và *nhu cầu sau 6 tháng* cùng trách nhiệm chính. Gói gọn trong **1 trang hoặc 1 slide**.
@@ -86,17 +86,17 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ## 4. Thứ tự phối hợp (Tránh chờ nhau & tránh conflict)
 
-1. **Bước 1 · Setup & Đầu vào (cả 3 người):** Chốt dự án (Thành viên 1 ghi `README.md` + `TEAM.md`) → mỗi người gửi nhanh >= 6 stakeholder cho Thành viên 2.
+1. **Bước 1 · Setup & Đầu vào (cả 3 người):** Chốt dự án (Đỗ Hồng Vỹ ghi `README.md` + `TEAM.md`) → mỗi người gửi nhanh >= 6 stakeholder cho Vũ Văn Chủ.
 2. **Bước 2 · Làm song song đợt 1:**
-   - Thành viên 2 hoàn thiện **Bài 1** (`01-stakeholder.md`) trước tiên để mở khóa đầu vào cho Bài 2.
-   - Thành viên 3 bắt đầu dựng khung **Bài 3** (`03-ai-team.md`) ngay theo dự án đã chốt.
-   - Thành viên 1 chuẩn bị cấu trúc Pitch & danh sách việc cho bảng RACI của **Bài 2**.
+   - Vũ Văn Chủ hoàn thiện **Bài 1** (`01-stakeholder.md`) trước tiên để mở khóa đầu vào cho Bài 2.
+   - Đào Quang Huy bắt đầu dựng khung **Bài 3** (`03-ai-team.md`) ngay theo dự án đã chốt.
+   - Đỗ Hồng Vỹ chuẩn bị cấu trúc Pitch & danh sách việc cho bảng RACI của **Bài 2**.
 3. **Bước 3 · Làm song song đợt 2:**
-   - Thành viên 1 hoàn thiện **Bài 2** (`02-pitch-raci.md`) dựa trên Top Stakeholder từ Bài 1.
+   - Đỗ Hồng Vỹ hoàn thiện **Bài 2** (`02-pitch-raci.md`) dựa trên Top Stakeholder từ Bài 1.
    - Cả 3 người điền **Pitch 3 câu cá nhân** (`02-pitch-ca-nhan.md`) và **Điểm Team Health cá nhân** (`04-diem-ca-nhan.md`).
-   - Thành viên 3 hoàn tất **Bài 3** (`03-ai-team.md`).
-4. **Bước 4 · Chốt Bài 4:** Cả 3 người bàn 10 phút chỗ lệch điểm lớn nhất → Thành viên 2 hoàn thiện **Bài 4** (`04-team-health-growth.md`).
-5. **Bước 5 · Hoàn tất `TEAM.md` & QA cuối:** Cả 3 người điền mục cá nhân + khai báo AI trong `TEAM.md` → Thành viên 3 rà chéo theo `RUBRIC.md` → Thành viên 1 kiểm tra checklist `SUBMISSION.md`, push commit cuối và báo cả nhóm nộp link trên LMS.
+   - Đào Quang Huy hoàn tất **Bài 3** (`03-ai-team.md`).
+4. **Bước 4 · Chốt Bài 4:** Cả 3 người bàn 10 phút chỗ lệch điểm lớn nhất → Vũ Văn Chủ hoàn thiện **Bài 4** (`04-team-health-growth.md`).
+5. **Bước 5 · Hoàn tất `TEAM.md` & QA cuối:** Cả 3 người điền mục cá nhân + khai báo AI trong `TEAM.md` → Đào Quang Huy rà chéo theo `RUBRIC.md` → Đỗ Hồng Vỹ kiểm tra checklist `SUBMISSION.md`, push commit cuối và báo cả nhóm nộp link trên LMS.
 
 ---
 
@@ -107,8 +107,8 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
   git pull origin master
   ```
 - Để tránh đụng độ trên các file dùng chung (`TEAM.md`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`), nên tạo nhánh riêng theo thành viên rồi gộp vào `master`, hoặc nhắn nhóm trước khi sửa file chung:
-  - Thành viên 1: `feat/tv1-setup-bai2`
-  - Thành viên 2: `feat/tv2-bai1-bai4`
-  - Thành viên 3: `feat/tv3-bai3-qa`
+  - Thành viên 1 (Đỗ Hồng Vỹ): `feat/vy-setup-bai2`
+  - Thành viên 2 (Vũ Văn Chủ): `feat/chu-bai1-bai4`
+  - Thành viên 3 (Đào Quang Huy): `feat/huy-bai3-qa`
 - Nếu có thêm ảnh hoặc slide (`01-stakeholder.png`, `03-ai-team.pdf`, v.v.), bắt buộc đặt trong `report/team/` và gắn link trong file `.md` tương ứng.
 - **Bảo mật:** Không commit `.env`, API key, token, mật khẩu hoặc dữ liệu nhạy cảm lên repo.
