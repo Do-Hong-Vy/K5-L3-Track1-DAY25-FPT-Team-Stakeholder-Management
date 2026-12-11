@@ -2,16 +2,16 @@
 
 > Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Dùng [phiếu nháp](../working/04-diem-ca-nhan.md) nếu cần.
 >
-> ⚠️ **Chờ điểm của Đỗ Hồng Vỹ và Vũ Văn Chủ** trong [04-diem-ca-nhan.md](../working/04-diem-ca-nhan.md). Khi có đủ 3 người, cập nhật cột điểm, trung bình, khoảng thấp–cao và dòng "chỗ lệch nhiều nhất". Phần kế hoạch bên dưới viết từ quan sát chung của buổi lab, chỉnh lại nếu chỗ lệch thực tế khác.
+> ⚠️ **Chờ điểm của Đỗ Hồng Vỹ** trong [04-diem-ca-nhan.md](../working/04-diem-ca-nhan.md). Khi có đủ 3 người, cập nhật cột điểm, trung bình, khoảng thấp–cao và dòng "chỗ lệch nhiều nhất". Phần kế hoạch bên dưới viết từ quan sát chung của buổi lab, chỉnh lại nếu chỗ lệch thực tế khác.
 
 ## Hiện trạng
 
 | Khía cạnh | Điểm từng người (Vỹ, Chủ, Huy) | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | --- | --- | --- |
-| Chất lượng AI | [?], [?], 3 | [tính] | [tính] | Demo trả lời được nhưng chưa có bộ kiểm thử do Phòng Đào tạo duyệt, nên chưa đo được |
-| Tiến độ | [?], [?], 3 | [tính] | [tính] | Chia file theo người nên làm song song được; đề tài dự án chốt muộn làm chậm các bài phía sau |
-| Tinh thần team | [?], [?], 4 | [tính] | [tính] | Phân công rõ trong TASK.md, trao đổi nhanh |
-| Tốc độ ra sản phẩm | [?], [?], 3 | [tính] | [tính] | Bài 2 phải chờ Bài 1; chatbot chưa có đường đưa bản sửa tới người dùng thật |
+| Chất lượng AI | [?], 3, 3 | [tính] | [tính] | Demo trả lời được nhưng chưa có bộ kiểm thử do Phòng Đào tạo duyệt, nên chưa đo được |
+| Tiến độ | [?], 3, 3 | [tính] | [tính] | Chia file theo người nên làm song song được; đề tài dự án chốt muộn làm chậm các bài phía sau |
+| Tinh thần team | [?], 3, 4 | [tính] | [tính] | Phân công rõ trong TASK.md, trao đổi nhanh |
+| Tốc độ ra sản phẩm | [?], 2, 3 | [tính] | [tính] | Bài 2 phải chờ Bài 1; chatbot chưa có đường đưa bản sửa tới người dùng thật |
 
 **Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** [điền sau khi so điểm: khía cạnh có khoảng thấp–cao rộng nhất, lý do mỗi người chấm khác nhau, và điều nhóm thống nhất sau 10 phút trao đổi]
 

@@ -25,7 +25,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 - [x] **Chốt bối cảnh dự án chung (5 phút đầu):** Thống nhất tên nhóm, tên dự án, việc AI hỗ trợ, người dùng trực tiếp, người quyết định, giai đoạn hiện tại và 1 vấn đề cần xử lý tiếp. — ✅ *đã chốt: chatbot học vụ (xem README)*
 - [ ] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Vũ Văn Chủ (Thành viên 2) tổng hợp. — ✅ Huy · Chủ có danh sách nháp · ⏳ Vỹ
 - [ ] **CP2 cá nhân ([`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md)):** Mỗi người viết **1 pitch 3 câu** cho một stakeholder *khác* stakeholder chính của bài nhóm. — ✅ Huy, Chủ · ⏳ Vỹ
-- [ ] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người tự chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát. — ✅ Huy · Chủ có điểm đề xuất chờ xác nhận · ⏳ Vỹ
+- [ ] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát. — ✅ Huy, Chủ · ⏳ Vỹ
 - [ ] **Cập nhật [`TEAM.md`](TEAM.md):** Điền đúng Họ tên, MSSV, Vai trò, Phân công; khai báo công cụ AI đã dùng (nếu có) ở bảng **Sử dụng AI**; viết đầy đủ mục **`INDIVIDUAL · Đóng góp cá nhân`** (theo mẫu `HoVaTenKhongDau-MSSV`, dẫn tên file/commit cụ thể). — ✅ Huy, Chủ · ⏳ Vỹ
 - [ ] **Nộp LMS:** Tự dán link repo fork `https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management` vào **Lab Submission Day 25** trên LMS trước hạn. — ⏳ cả 3 người, sau khi merge bản cuối
 
@@ -60,7 +60,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [x] **Chiến lược & Định dạng (5đ):** Ghi rõ mối lo, hành động cụ thể (gắn với mối lo, tránh chung chung) và thời điểm cho từng người ưu tiên. Gói gọn đúng **1 trang** (hoặc xuất 1 ảnh lưu tại `report/team/01-stakeholder.png` và gắn link vào `.md`). — *Huy soạn, đã chốt*
    - [x] Chuyển ngay Top Stakeholder & mối lo chính cho Đỗ Hồng Vỹ (Thành viên 1) làm Bài 2. — *không cần: Bài 1 và Bài 2 viết cùng lúc, đã khớp*
 2. **Chủ trì viết Bài 4 · Team Health & Growth Plan ([`report/team/04-team-health-growth.md`](report/team/04-team-health-growth.md) — 20 điểm):**
-   - [ ] **Hiện trạng (6đ):** Sau khi cả 3 người điền `report/working/04-diem-ca-nhan.md`, tính *Điểm trung bình*, khoảng *Thấp–cao*, và ghi chú quan sát cho cả 4 khía cạnh. — ⏳ *chờ điểm của Vỹ và Chủ*
+   - [ ] **Hiện trạng (6đ):** Sau khi cả 3 người điền `report/working/04-diem-ca-nhan.md`, tính *Điểm trung bình*, khoảng *Thấp–cao*, và ghi chú quan sát cho cả 4 khía cạnh. — ⏳ *chờ điểm của Vỹ*
    - [ ] **Chênh lệch & Ưu tiên (4đ):** Ghi rõ khía cạnh lệch nhiều nhất, điều nhóm rút ra sau trao đổi và **2–3 điều cần cải thiện** gắn trực tiếp hiện trạng. — ⏳ *chờ so điểm; 2–3 điều cần cải thiện đã có nháp*
    - [x] **Kế hoạch 30 ngày (5đ):** Ghi bảng việc làm cụ thể trong 30 ngày, *Người phụ trách* rõ ràng và *Dấu hiệu hoàn thành* kiểm tra được. Gói gọn trong **1 trang**. — *Huy soạn, đã chốt*
    - [x] **Năng lực & Hỗ trợ (5đ):** Ghi **1 vai trò & năng lực cần nâng** (chọn đúng trục *Technical / Business / Governance*, cấp hiện tại L1/L2/L3 → mục tiêu & việc học cụ thể) và **1 vị trí cần tuyển hoặc hỗ trợ** kèm lý do gắn nhu cầu team. — *Huy soạn, đã chốt*
@@ -120,7 +120,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 **Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và kế hoạch 30 ngày của Bài 4), đã nằm trên `master`. **Huy đã xong toàn bộ phần của mình.** Các việc dưới đây đang chờ, đánh dấu `[x]` khi xong:
 
 **Vũ Văn Chủ**
-- [ ] Xác nhận dòng điểm Team Health đề xuất trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
+- [x] Xác nhận dòng điểm Team Health trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
 - [x] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md) cho Chuyên viên PĐT
 - [x] Điền MSSV trong bảng thành viên và mục `VuVanChu-2A202603873` trong [`TEAM.md`](TEAM.md); nội dung đóng góp và khai báo AI đã bổ sung
 - [ ] Xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày

@@ -20,7 +20,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Claude Code (Đào Quang Huy) | Soạn nháp README (chuẩn bị dự án), Bài 1–4, danh sách stakeholder kỹ thuật, checklist QA | Đối chiếu từng bài với RUBRIC; cả nhóm rà lại bối cảnh và phân vai; không dùng số liệu chưa đo, chỗ chưa có số ghi rõ là giả định kèm cách đo |
-| Codex / ChatGPT (hỗ trợ Vũ Văn Chủ) | Đọc dự án, soạn pitch và danh sách stakeholder, đề xuất điểm Team Health, rà RACI và cập nhật phần việc cá nhân | Đối chiếu README, TASK, RULES và RUBRIC; điểm đề xuất chờ Chủ xác nhận, không coi là kết quả đo |
+| Codex / ChatGPT (hỗ trợ Vũ Văn Chủ) | Đọc dự án, soạn pitch và danh sách stakeholder, đề xuất điểm Team Health, rà RACI và cập nhật phần việc cá nhân | Đối chiếu README, TASK, RULES và RUBRIC; Chủ đã xác nhận điểm cá nhân, không coi đó là kết quả đo |
 | [điền] | [điền] | [điền] |
 
 ## INDIVIDUAL · Đóng góp cá nhân
@@ -35,7 +35,7 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### VuVanChu-2A202603873
 
-- Công việc: phụ trách Bài 1 và Bài 4; chuẩn bị danh sách stakeholder, pitch cá nhân và điểm Team Health đề xuất; rà soát RACI Bài 2 theo rubric. Điểm cá nhân cần Chủ xác nhận; phần tổng hợp Bài 4 chờ đủ điểm và trao đổi nhóm.
+- Công việc: phụ trách Bài 1 và Bài 4; chuẩn bị danh sách stakeholder, pitch cá nhân và xác nhận điểm Team Health; rà soát RACI Bài 2 theo rubric. Phần tổng hợp Bài 4 chờ đủ điểm và trao đổi nhóm.
 - Bằng chứng: [danh sách stakeholder và rà RACI](report/working/01-stakeholder-goi-y-chu.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), [điểm Team Health](report/working/04-diem-ca-nhan.md).
 - Điều rút ra từ rà soát: cần xác định đúng người có quyền quyết định và người thực hiện trong RACI; chất lượng chatbot phải được kiểm thử bằng đáp án do chuyên viên nghiệp vụ duyệt trước khi mở pilot.
 
