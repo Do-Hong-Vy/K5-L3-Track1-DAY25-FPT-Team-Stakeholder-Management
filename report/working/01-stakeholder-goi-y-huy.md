@@ -1,6 +1,6 @@
 # Nháp · Stakeholder gợi ý từ Đào Quang Huy (CP1 cá nhân)
 
-> Gửi Vũ Văn Chủ để tổng hợp vào [Bài 1](../team/01-stakeholder.md). Tập trung vào mảng kỹ thuật, dữ liệu, vận hành, bảo mật. Bối cảnh giả định giống [Bài 3](../team/03-ai-team.md); thái độ là dự đoán, cần xác minh khi gặp.
+> Gửi Vũ Văn Chủ để tổng hợp vào [Bài 1](../team/01-stakeholder.md). Tập trung vào mảng kỹ thuật, dữ liệu, vận hành, bảo mật. Bối cảnh theo [README](../../README.md); thái độ là dự đoán, cần xác minh khi gặp.
 
 | # | Stakeholder | Nhóm vai trò (CP1.1) | Ảnh hưởng · Quan tâm (dự đoán) | Thái độ (dự đoán) | Được / mất | Mối lo |
 | ---: | --- | --- | --- | --- | --- | --- |

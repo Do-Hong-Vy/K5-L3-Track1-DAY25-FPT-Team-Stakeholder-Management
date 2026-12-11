@@ -2,7 +2,7 @@
 
 > Nộp 1 trang hoặc 1 slide gồm sơ đồ team và bảng thứ tự tuyển.
 >
-> **Bối cảnh (giả định, chờ trưởng nhóm chốt trong README):** chatbot AI trả lời câu hỏi học vụ của sinh viên (quy chế, học phí, đăng ký môn) dựa trên tài liệu của Phòng Đào tạo, mỗi câu trả lời có trích dẫn nguồn. Team hiện có 3 người.
+> **Bối cảnh (theo [README](../../README.md)):** chatbot AI trả lời câu hỏi học vụ của sinh viên (quy chế, học phí, đăng ký môn) dựa trên tài liệu của Phòng Đào tạo, mỗi câu trả lời có trích dẫn nguồn. Team hiện có 3 người.
 
 - **Giai đoạn dự án:** Thử nghiệm (pilot). Đã có bản demo nội bộ, chưa mở cho sinh viên thật dùng; số liệu chất lượng chưa đo trên câu hỏi thật.
 - **Kiến trúc:** **Tập trung**. Lý do:

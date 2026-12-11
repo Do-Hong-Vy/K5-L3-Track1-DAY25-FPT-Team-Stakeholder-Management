@@ -22,7 +22,7 @@
 
 Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệu cho bài nhóm và đủ bằng chứng chấm điểm cá nhân:
 
-- [ ] **Chốt bối cảnh dự án chung (5 phút đầu):** Thống nhất tên nhóm, tên dự án, việc AI hỗ trợ, người dùng trực tiếp, người quyết định, giai đoạn hiện tại và 1 vấn đề cần xử lý tiếp. — ✅ *Huy đã soạn (chatbot học vụ, xem README); ⏳ chờ cả nhóm xác nhận*
+- [x] **Chốt bối cảnh dự án chung (5 phút đầu):** Thống nhất tên nhóm, tên dự án, việc AI hỗ trợ, người dùng trực tiếp, người quyết định, giai đoạn hiện tại và 1 vấn đề cần xử lý tiếp. — ✅ *đã chốt: chatbot học vụ (xem README)*
 - [ ] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Vũ Văn Chủ (Thành viên 2) tổng hợp. — ✅ Huy · ⏳ Vỹ, Chủ
 - [ ] **CP2 cá nhân ([`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md)):** Mỗi người viết **1 pitch 3 câu** cho một stakeholder *khác* stakeholder chính của bài nhóm. — ✅ Huy · ⏳ Vỹ, Chủ
 - [ ] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người tự chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát. — ✅ Huy · ⏳ Vỹ, Chủ
@@ -36,14 +36,14 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 ### Thành viên 1 · Đỗ Hồng Vỹ (Trưởng nhóm — Setup, Bài 2 & Chốt nộp)
 
 1. **Setup dự án chung ([`README.md`](README.md) & [`TEAM.md`](TEAM.md)):**
-   - [x] Điền bảng *Chuẩn bị dự án của nhóm* trong `README.md` (phân biệt rõ số liệu đã đo và giả định cần xác minh). — *nháp do Huy soạn, chờ Vỹ duyệt*
-   - [x] Điền phần *Thông tin nhóm* đầu file `TEAM.md` (Tên nhóm, GitHub trưởng nhóm, dự án, link repo chung). — *nháp do Huy soạn, chờ Vỹ duyệt*
+   - [x] Điền bảng *Chuẩn bị dự án của nhóm* trong `README.md` (phân biệt rõ số liệu đã đo và giả định cần xác minh). — *Huy soạn, đã chốt*
+   - [x] Điền phần *Thông tin nhóm* đầu file `TEAM.md` (Tên nhóm, GitHub trưởng nhóm, dự án, link repo chung). — *Huy soạn, đã chốt*
 2. **Chủ trì Bài 2 · Pitch & RACI ([`report/team/02-pitch-raci.md`](report/team/02-pitch-raci.md) — 25 điểm):**
-   - [x] **Stakeholder chính & Mối lo (3đ):** Chọn 1 stakeholder chính từ Bài 1, nêu mối lo cụ thể gắn với tác động lên chính họ. — *nháp do Huy soạn, chờ Vỹ duyệt*
-   - [x] **Pitch kết luận trước (8đ, tối đa nửa trang):** Đưa *Kết luận / đề xuất* lên đầu → 2–3 *Lý do* → *Bằng chứng* (ghi nguồn/bối cảnh đo hoặc kế hoạch đo nếu chưa có số) → *Việc cần quyết định* (ai quyết định điều gì, trước khi nào). — *nháp do Huy soạn, chờ Vỹ duyệt*
-   - [x] **Phản biện & Trả lời (4đ):** Nêu 1 phản biện sát mối lo thực tế và câu trả lời có hành động hoặc bằng chứng cụ thể. — *nháp do Huy soạn, chờ Vỹ duyệt*
-   - [x] **Bảng RACI 5–6 dòng (10đ):** Gồm các việc của dự án và **bắt buộc có 2 dòng**: `Tạm dừng hệ thống` và `Xin quyết định dùng chính thức`. — *nháp do Huy soạn, chờ Vỹ duyệt*
-   - [x] Tự kiểm RACI: mỗi dòng **đúng 1 A** (A phải là người, AI không bao giờ là A), **ít nhất 1 R**; việc nội bộ thì R & A thuộc team; quyết định bên ngoài thì stakeholder làm A (ghi rõ cần xác nhận); phân biệt rõ C (hỏi trước) và I (báo sau). — *nháp do Huy soạn, chờ Vỹ duyệt*
+   - [x] **Stakeholder chính & Mối lo (3đ):** Chọn 1 stakeholder chính từ Bài 1, nêu mối lo cụ thể gắn với tác động lên chính họ. — *Huy soạn, đã chốt*
+   - [x] **Pitch kết luận trước (8đ, tối đa nửa trang):** Đưa *Kết luận / đề xuất* lên đầu → 2–3 *Lý do* → *Bằng chứng* (ghi nguồn/bối cảnh đo hoặc kế hoạch đo nếu chưa có số) → *Việc cần quyết định* (ai quyết định điều gì, trước khi nào). — *Huy soạn, đã chốt*
+   - [x] **Phản biện & Trả lời (4đ):** Nêu 1 phản biện sát mối lo thực tế và câu trả lời có hành động hoặc bằng chứng cụ thể. — *Huy soạn, đã chốt*
+   - [x] **Bảng RACI 5–6 dòng (10đ):** Gồm các việc của dự án và **bắt buộc có 2 dòng**: `Tạm dừng hệ thống` và `Xin quyết định dùng chính thức`. — *Huy soạn, đã chốt*
+   - [x] Tự kiểm RACI: mỗi dòng **đúng 1 A** (A phải là người, AI không bao giờ là A), **ít nhất 1 R**; việc nội bộ thì R & A thuộc team; quyết định bên ngoài thì stakeholder làm A (ghi rõ cần xác nhận); phân biệt rõ C (hỏi trước) và I (báo sau). — *Huy soạn, đã chốt*
 3. **Điều phối Bài 4 & Chốt repo:**
    - [ ] Dẫn dắt thảo luận 10 phút khi nhóm so điểm Team Health, chọn chỗ lệch lớn nhất và thống nhất ưu tiên.
    - [ ] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `master` và báo các thành viên nộp link lên LMS.
@@ -53,17 +53,17 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 ### Thành viên 2 · Vũ Văn Chủ (Phụ trách Bài 1 & Bài 4)
 
 1. **Chủ trì Bài 1 · Sơ đồ Stakeholder & Chiến lược ([`report/team/01-stakeholder.md`](report/team/01-stakeholder.md) — 20 điểm):**
-   - [x] **Nhận diện (3đ):** Thu thập stakeholder của cả 3 thành viên, lọc còn tối thiểu **6 stakeholder** đại diện đủ các nhóm (người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật). — *nháp do Huy soạn, chờ Chủ duyệt*
-   - [x] **Ma trận 4 ô (5đ):** Xếp đúng 2 trục *Ảnh hưởng × Quan tâm* (*Giữ hài lòng, Quản lý chặt, Theo dõi, Thông tin đầy đủ*), nhất quán theo quyền quyết định/tác động và mức độ quan tâm. — *nháp do Huy soạn, chờ Chủ duyệt*
-   - [x] **Thái độ & Được/Mất (4đ):** Ghi rõ thái độ (*ủng hộ / trung lập / thận trọng / phản đối*) và được/mất của từng stakeholder. — *nháp do Huy soạn, chờ Chủ duyệt*
-   - [x] **Ưu tiên (3đ):** Xác định **Top 2 Champion** và **Top 2 Thận trọng/Blocker** (nếu thực tế chưa đủ 2 thì giải thích rõ dựa trên bối cảnh dự án, không tự bịa). — *nháp do Huy soạn, chờ Chủ duyệt*
-   - [x] **Chiến lược & Định dạng (5đ):** Ghi rõ mối lo, hành động cụ thể (gắn với mối lo, tránh chung chung) và thời điểm cho từng người ưu tiên. Gói gọn đúng **1 trang** (hoặc xuất 1 ảnh lưu tại `report/team/01-stakeholder.png` và gắn link vào `.md`). — *nháp do Huy soạn, chờ Chủ duyệt*
+   - [x] **Nhận diện (3đ):** Thu thập stakeholder của cả 3 thành viên, lọc còn tối thiểu **6 stakeholder** đại diện đủ các nhóm (người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật). — *Huy soạn, đã chốt*
+   - [x] **Ma trận 4 ô (5đ):** Xếp đúng 2 trục *Ảnh hưởng × Quan tâm* (*Giữ hài lòng, Quản lý chặt, Theo dõi, Thông tin đầy đủ*), nhất quán theo quyền quyết định/tác động và mức độ quan tâm. — *Huy soạn, đã chốt*
+   - [x] **Thái độ & Được/Mất (4đ):** Ghi rõ thái độ (*ủng hộ / trung lập / thận trọng / phản đối*) và được/mất của từng stakeholder. — *Huy soạn, đã chốt*
+   - [x] **Ưu tiên (3đ):** Xác định **Top 2 Champion** và **Top 2 Thận trọng/Blocker** (nếu thực tế chưa đủ 2 thì giải thích rõ dựa trên bối cảnh dự án, không tự bịa). — *Huy soạn, đã chốt*
+   - [x] **Chiến lược & Định dạng (5đ):** Ghi rõ mối lo, hành động cụ thể (gắn với mối lo, tránh chung chung) và thời điểm cho từng người ưu tiên. Gói gọn đúng **1 trang** (hoặc xuất 1 ảnh lưu tại `report/team/01-stakeholder.png` và gắn link vào `.md`). — *Huy soạn, đã chốt*
    - [x] Chuyển ngay Top Stakeholder & mối lo chính cho Đỗ Hồng Vỹ (Thành viên 1) làm Bài 2. — *không cần: Bài 1 và Bài 2 viết cùng lúc, đã khớp*
 2. **Chủ trì viết Bài 4 · Team Health & Growth Plan ([`report/team/04-team-health-growth.md`](report/team/04-team-health-growth.md) — 20 điểm):**
    - [ ] **Hiện trạng (6đ):** Sau khi cả 3 người điền `report/working/04-diem-ca-nhan.md`, tính *Điểm trung bình*, khoảng *Thấp–cao*, và ghi chú quan sát cho cả 4 khía cạnh. — ⏳ *chờ điểm của Vỹ và Chủ*
    - [ ] **Chênh lệch & Ưu tiên (4đ):** Ghi rõ khía cạnh lệch nhiều nhất, điều nhóm rút ra sau trao đổi và **2–3 điều cần cải thiện** gắn trực tiếp hiện trạng. — ⏳ *chờ so điểm; 2–3 điều cần cải thiện đã có nháp*
-   - [x] **Kế hoạch 30 ngày (5đ):** Ghi bảng việc làm cụ thể trong 30 ngày, *Người phụ trách* rõ ràng và *Dấu hiệu hoàn thành* kiểm tra được. Gói gọn trong **1 trang**. — *nháp do Huy soạn, chờ Chủ duyệt*
-   - [x] **Năng lực & Hỗ trợ (5đ):** Ghi **1 vai trò & năng lực cần nâng** (chọn đúng trục *Technical / Business / Governance*, cấp hiện tại L1/L2/L3 → mục tiêu & việc học cụ thể) và **1 vị trí cần tuyển hoặc hỗ trợ** kèm lý do gắn nhu cầu team. — *nháp do Huy soạn, chờ Chủ duyệt*
+   - [x] **Kế hoạch 30 ngày (5đ):** Ghi bảng việc làm cụ thể trong 30 ngày, *Người phụ trách* rõ ràng và *Dấu hiệu hoàn thành* kiểm tra được. Gói gọn trong **1 trang**. — *Huy soạn, đã chốt*
+   - [x] **Năng lực & Hỗ trợ (5đ):** Ghi **1 vai trò & năng lực cần nâng** (chọn đúng trục *Technical / Business / Governance*, cấp hiện tại L1/L2/L3 → mục tiêu & việc học cụ thể) và **1 vị trí cần tuyển hoặc hỗ trợ** kèm lý do gắn nhu cầu team. — *Huy soạn, đã chốt*
 3. **Rà soát chéo Bài 2:**
    - [ ] Đối chiếu `report/team/02-pitch-raci.md` với bảng tiêu chí CP2 trong `RUBRIC.md` (đặc biệt check quy tắc 1 A, >=1 R, và 2 dòng bắt buộc).
 
@@ -117,24 +117,23 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ## 6. Tình trạng & việc còn thiếu (cập nhật 11/12/2026)
 
-Bản nháp của Bài 1–4, README và TEAM.md (phần chung) đã nằm trên `master`. **Huy đã xong toàn bộ phần của mình.** Các việc dưới đây đang chờ, đánh dấu `[x]` khi xong:
+**Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và kế hoạch 30 ngày của Bài 4), đã nằm trên `master`. **Huy đã xong toàn bộ phần của mình.** Các việc dưới đây đang chờ, đánh dấu `[x]` khi xong:
 
 **Vũ Văn Chủ**
 - [ ] Điền 1 dòng điểm Team Health vào [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
 - [ ] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md), cho stakeholder khác Trưởng Phòng Đào tạo và khác Bộ phận bảo mật (Huy đã chọn), ví dụ Chuyên viên PĐT, Phòng CNTT hoặc Sinh viên
 - [ ] Điền MSSV trong bảng thành viên và mục `VuVanChu-MSSV` trong [`TEAM.md`](TEAM.md); thêm dòng khai báo AI nếu có dùng
-- [ ] Duyệt nháp [Bài 1](report/team/01-stakeholder.md) và [Bài 4](report/team/04-team-health-growth.md); xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày
-- [ ] Rà soát chéo Bài 2 theo CP2 trong `RUBRIC.md` (Huy đã rà một lần)
+- [ ] Xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày
 - [ ] Sau khi có đủ 3 dòng điểm: điền trung bình, khoảng thấp–cao và "chỗ lệch nhiều nhất" vào Bài 4 (hoặc gửi điểm để Huy điền)
 
 **Đỗ Hồng Vỹ**
 - [ ] Điền 1 dòng điểm Team Health vào [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
 - [ ] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md), cho stakeholder chưa ai chọn
 - [ ] Điền MSSV trong bảng thành viên và mục `DoHongVy-MSSV` trong [`TEAM.md`](TEAM.md); thêm dòng khai báo AI nếu có dùng
-- [ ] Duyệt nháp [README](README.md) và [Bài 2](report/team/02-pitch-raci.md); xác nhận việc "Đầu vào chốt muộn" được giao cho mình trong kế hoạch 30 ngày
+- [ ] Xác nhận việc "Đầu vào chốt muộn" được giao cho mình trong kế hoạch 30 ngày
 - [ ] Dẫn 10 phút so điểm Team Health, rồi kiểm tra checklist `SUBMISSION.md` lần cuối
 
 **Cả nhóm**
-- [ ] Xác nhận đề tài *chatbot học vụ* (Huy soạn). Nếu đổi đề tài, báo Huy để sửa đồng bộ Bài 1–4
+- [x] Chốt đề tài *chatbot học vụ* và phần chung (README, Bài 1–3, kế hoạch Bài 4), ngày 11/12/2026
 - [ ] Huy chạy lại [`report/working/qa-checklist-huy.md`](report/working/qa-checklist-huy.md) khi các mục trên xong (còn 2 mục: Bài 4 và TEAM.md)
 - [ ] Mỗi người tự nộp link repo trên LMS trước 23:59 (UTC+7)

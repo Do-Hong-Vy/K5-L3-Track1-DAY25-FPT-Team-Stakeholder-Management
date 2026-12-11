@@ -47,4 +47,4 @@ Tên vai trò phải giống nhau ở cả 4 bài (dùng đúng chữ trong Bài
 
 - Bài 1–3 và README đã khớp vai trò theo bảng mục 1. Pitch chính khoảng 245 từ (dưới nửa trang). RACI 6 dòng, đạt cả 5 luật.
 - Không tìm thấy `.env`, key, token hay dữ liệu cá nhân thật trong repo.
-- **Còn mở:** điểm Team Health của Vỹ và Chủ, nên Bài 4 chưa có trung bình, khoảng thấp–cao và chỗ lệch. TEAM.md còn thiếu MSSV và mục INDIVIDUAL của Vỹ và Chủ. Hai người cần xác nhận việc được giao trong kế hoạch 30 ngày. Đề tài dự án do Huy soạn, cả nhóm cần xác nhận.
+- **Còn mở:** điểm Team Health của Vỹ và Chủ, nên Bài 4 chưa có trung bình, khoảng thấp–cao và chỗ lệch. TEAM.md còn thiếu MSSV và mục INDIVIDUAL của Vỹ và Chủ. Hai người cần xác nhận việc được giao trong kế hoạch 30 ngày. Đề tài và phần chung đã chốt ngày 11/12/2026.
