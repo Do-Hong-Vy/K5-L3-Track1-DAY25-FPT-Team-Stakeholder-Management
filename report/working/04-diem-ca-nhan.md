@@ -4,4 +4,4 @@ Trong 5 phút, mỗi người chấm 1–5 cho cả bốn khía cạnh. Sau đó
 
 | Thành viên | Chất lượng AI | Tiến độ | Tinh thần team | Tốc độ ra sản phẩm | Ghi chú |
 | --- | --- | --- | --- | --- | --- |
-| [điền] | [1–5] | [1–5] | [1–5] | [1–5] | [điền] |
+| Đào Quang Huy | 3 | 3 | 4 | 3 | Chất lượng AI: demo trả lời ổn nhưng chưa có bộ kiểm thử do Phòng Đào tạo duyệt nên chưa đo được. Tiến độ: làm song song được nhờ chia file, nhưng đề tài chốt muộn. Tinh thần: phân công rõ, trao đổi nhanh. Tốc độ: còn chờ Bài 1 xong mới hoàn thiện Bài 2. |

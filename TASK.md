@@ -14,7 +14,7 @@
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | **Thành viên 1** | **Đỗ Hồng Vỹ** *(điền MSSV)* | **Trưởng nhóm** · Điều phối & Pitch/RACI | `README.md` (mục Chuẩn bị dự án)<br>`TEAM.md` (thông tin chung & chốt cuối)<br>`report/team/02-pitch-raci.md` (**Bài 2**) | 25đ + Điều phối | Rà soát tổng thể & `SUBMISSION.md` |
 | **Thành viên 2** | **Vũ Văn Chủ** *(điền MSSV)* | **Stakeholder & Team Health** | `report/team/01-stakeholder.md` (**Bài 1**)<br>`report/team/04-team-health-growth.md` (**Bài 4**) | 20đ + 20đ | Rà soát `02-pitch-raci.md` (luật RACI) |
-| **Thành viên 3** | **Đào Quang Huy** *(điền MSSV)* | **Kiến trúc AI Team & QA đồng bộ** | `report/team/03-ai-team.md` (**Bài 3**)<br>Hỗ trợ góc nhìn Kỹ thuật/Bảo mật cho Bài 1 | 25đ + QA | Rà soát logic xuyên suốt Bài 1, 2, 4 theo `RUBRIC.md` |
+| **Thành viên 3** | **Đào Quang Huy** · 2A202603642 | **Kiến trúc AI Team & QA đồng bộ** | `report/team/03-ai-team.md` (**Bài 3**)<br>Hỗ trợ góc nhìn Kỹ thuật/Bảo mật cho Bài 1 | 25đ + QA | Rà soát logic xuyên suốt Bài 1, 2, 4 theo `RUBRIC.md` |
 
 ---
 
