@@ -55,5 +55,6 @@ Tên vai trò phải giống nhau ở cả 4 bài (dùng đúng chữ trong Bài
 - TEAM.md có đủ MSSV của 3 người, 3 dòng khai báo AI và 3 mục INDIVIDUAL.
 - Danh sách stakeholder cá nhân của Vỹ và Chủ khớp Bài 1; pitch cá nhân của 3 người chọn 3 stakeholder khác nhau, đều khác stakeholder chính.
 - Không có `.env`, key, token trong repo.
-- **Còn mở:** Chủ chưa tick xác nhận việc "Bản sửa chậm tới người dùng" (không ảnh hưởng điểm); mỗi người tự nộp link trên LMS.
+- Chủ đã xác nhận việc "Bản sửa chậm tới người dùng". Repo công khai, TA mở được link.
+- **Còn mở:** mỗi người tự nộp link trên LMS.
 

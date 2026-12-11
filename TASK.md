@@ -123,7 +123,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 - [x] Xác nhận dòng điểm Team Health trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
 - [x] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md) cho Chuyên viên PĐT
 - [x] Điền MSSV trong bảng thành viên và mục `VuVanChu-2A202603873` trong [`TEAM.md`](TEAM.md); nội dung đóng góp và khai báo AI đã bổ sung
-- [ ] Xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày
+- [x] Xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày
 - [x] Đủ 3 dòng điểm và đã tổng hợp trung bình, khoảng thấp–cao, "chỗ lệch nhiều nhất" vào [Bài 4](report/team/04-team-health-growth.md)
 
 **Đỗ Hồng Vỹ**
