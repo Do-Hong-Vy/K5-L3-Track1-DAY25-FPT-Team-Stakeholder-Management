@@ -9,7 +9,7 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | Đỗ Hồng Vỹ | [điền] | Trưởng nhóm | Setup dự án, điều phối nhóm, chủ trì Bài 2 (Pitch & RACI), chốt nộp bài |
+| 1 | Đỗ Hồng Vỹ | 2A202604107 | Trưởng nhóm | Setup dự án, điều phối nhóm, chủ trì Bài 2 (Pitch & RACI), chốt nộp bài |
 | 2 | Vũ Văn Chủ | 2A202603873 | Thành viên | Chủ trì Bài 1 (Stakeholder) & Bài 4 (Team Health & Growth Plan), rà soát Bài 2 |
 | 3 | Đào Quang Huy | 2A202603642 | Thành viên | Chủ trì Bài 3 (Thiết kế AI team), hỗ trợ Bài 1 (kỹ thuật/bảo mật), QA toàn bài |
 
@@ -21,17 +21,17 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | --- | --- | --- |
 | Claude Code (Đào Quang Huy) | Soạn nháp README (chuẩn bị dự án), Bài 1–4, danh sách stakeholder kỹ thuật, checklist QA | Đối chiếu từng bài với RUBRIC; cả nhóm rà lại bối cảnh và phân vai; không dùng số liệu chưa đo, chỗ chưa có số ghi rõ là giả định kèm cách đo |
 | Codex / ChatGPT (hỗ trợ Vũ Văn Chủ) | Đọc dự án, soạn pitch và danh sách stakeholder, đề xuất điểm Team Health, rà RACI và cập nhật phần việc cá nhân | Đối chiếu README, TASK, RULES và RUBRIC; Chủ đã xác nhận điểm cá nhân, không coi đó là kết quả đo |
-| [điền] | [điền] | [điền] |
+| Antigravity / Gemini (Đỗ Hồng Vỹ) | Lập bảng phân công TASK.md cho nhóm 3 người; hỗ trợ rà soát Bài 2 theo RUBRIC, soạn danh sách stakeholder cá nhân, pitch 3 câu, chấm điểm và tổng hợp Bài 4 | Đối chiếu toàn bộ nội dung với README, RUBRIC và RULES; xác nhận phân vai PM/RACI và không đưa số liệu chưa đo vào bài |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
 Mỗi thành viên thêm một mục theo mẫu sau.
 
-### DoHongVy-[MSSV]
+### DoHongVy-2A202604107
 
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- Công việc đã làm và phần bài phụ trách: fork và thiết lập repo chung cho nhóm; xây dựng bảng phân công [TASK.md](TASK.md) và khung thông tin nhóm trong [TEAM.md](TEAM.md); rà soát và chốt [Bài 2](report/team/02-pitch-raci.md) (Stakeholder chính, pitch kết luận trước ≤ nửa trang, phản biện câu nhạy cảm và bảng RACI 6 dòng đúng quy tắc); lập danh sách 7 stakeholder cá nhân góc nhìn PM, viết pitch 3 câu cho Phòng CNTT, tự chấm điểm Team Health, xác nhận đầu việc "Đầu vào chốt muộn" và tổng hợp hoàn thiện [Bài 4](report/team/04-team-health-growth.md) từ điểm của cả 3 thành viên.
+- Bằng chứng đóng góp: [TASK.md](TASK.md), [TEAM.md](TEAM.md), [Bài 2](report/team/02-pitch-raci.md), [Bài 4](report/team/04-team-health-growth.md), [report/working/01-stakeholder-goi-y-vy.md](report/working/01-stakeholder-goi-y-vy.md), dòng của Vỹ trong [02-pitch-ca-nhan.md](report/working/02-pitch-ca-nhan.md) và [04-diem-ca-nhan.md](report/working/04-diem-ca-nhan.md); các commit trên nhánh `master`.
+- Điều đã học hoặc cách áp dụng vào dự án: pitch cho người quyết định phải đưa kết luận, cơ chế kiểm soát rủi ro và kế hoạch đo bằng chứng lên đầu; trong RACI cần tách rõ vai trò A nội bộ của PM (gồm quyền tạm dừng hệ thống khi có lỗi nghiêm trọng) với vai trò A thuộc thẩm quyền Trưởng Phòng Đào tạo khi xin dùng chính thức. Áp dụng vào dự án bằng lịch họp 15 phút đầu tuần để chốt đầu vào đang chờ và tăng đồng bộ trong nhóm.
 
 ### VuVanChu-2A202603873
 

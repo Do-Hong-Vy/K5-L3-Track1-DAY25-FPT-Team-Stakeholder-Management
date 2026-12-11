@@ -12,7 +12,7 @@
 
 | Thành viên | Họ và tên / MSSV | Vai trò | File phụ trách chính (Owner) | Trọng số | Rà soát chéo |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| **Thành viên 1** | **Đỗ Hồng Vỹ** *(điền MSSV)* | **Trưởng nhóm** · Điều phối & Pitch/RACI | `README.md` (mục Chuẩn bị dự án)<br>`TEAM.md` (thông tin chung & chốt cuối)<br>`report/team/02-pitch-raci.md` (**Bài 2**) | 25đ + Điều phối | Rà soát tổng thể & `SUBMISSION.md` |
+| **Thành viên 1** | **Đỗ Hồng Vỹ** · 2A202604107 | **Trưởng nhóm** · Điều phối & Pitch/RACI | `README.md` (mục Chuẩn bị dự án)<br>`TEAM.md` (thông tin chung & chốt cuối)<br>`report/team/02-pitch-raci.md` (**Bài 2**) | 25đ + Điều phối | Rà soát tổng thể & `SUBMISSION.md` |
 | **Thành viên 2** | **Vũ Văn Chủ** · 2A202603873 | **Stakeholder & Team Health** | `report/team/01-stakeholder.md` (**Bài 1**)<br>`report/team/04-team-health-growth.md` (**Bài 4**) | 20đ + 20đ | Rà soát `02-pitch-raci.md` (luật RACI) |
 | **Thành viên 3** | **Đào Quang Huy** · 2A202603642 | **Kiến trúc AI Team & QA đồng bộ** | `report/team/03-ai-team.md` (**Bài 3**)<br>Hỗ trợ góc nhìn Kỹ thuật/Bảo mật cho Bài 1 | 25đ + QA | Rà soát logic xuyên suốt Bài 1, 2, 4 theo `RUBRIC.md` |
 
@@ -23,10 +23,10 @@
 Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệu cho bài nhóm và đủ bằng chứng chấm điểm cá nhân:
 
 - [x] **Chốt bối cảnh dự án chung (5 phút đầu):** Thống nhất tên nhóm, tên dự án, việc AI hỗ trợ, người dùng trực tiếp, người quyết định, giai đoạn hiện tại và 1 vấn đề cần xử lý tiếp. — ✅ *đã chốt: chatbot học vụ (xem README)*
-- [ ] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Vũ Văn Chủ (Thành viên 2) tổng hợp. — ✅ Huy · Chủ có danh sách nháp · ⏳ Vỹ
-- [ ] **CP2 cá nhân ([`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md)):** Mỗi người viết **1 pitch 3 câu** cho một stakeholder *khác* stakeholder chính của bài nhóm. — ✅ Huy, Chủ · ⏳ Vỹ
-- [ ] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát. — ✅ Huy, Chủ · ⏳ Vỹ
-- [ ] **Cập nhật [`TEAM.md`](TEAM.md):** Điền đúng Họ tên, MSSV, Vai trò, Phân công; khai báo công cụ AI đã dùng (nếu có) ở bảng **Sử dụng AI**; viết đầy đủ mục **`INDIVIDUAL · Đóng góp cá nhân`** (theo mẫu `HoVaTenKhongDau-MSSV`, dẫn tên file/commit cụ thể). — ✅ Huy, Chủ · ⏳ Vỹ
+- [x] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Vũ Văn Chủ (Thành viên 2) tổng hợp. — ✅ Huy, Chủ, Vỹ
+- [x] **CP2 cá nhân ([`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md)):** Mỗi người viết **1 pitch 3 câu** cho một stakeholder *khác* stakeholder chính của bài nhóm. — ✅ Huy, Chủ, Vỹ
+- [x] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát. — ✅ Huy, Chủ, Vỹ
+- [x] **Cập nhật [`TEAM.md`](TEAM.md):** Điền đúng Họ tên, MSSV, Vai trò, Phân công; khai báo công cụ AI đã dùng (nếu có) ở bảng **Sử dụng AI**; viết đầy đủ mục **`INDIVIDUAL · Đóng góp cá nhân`** (theo mẫu `HoVaTenKhongDau-MSSV`, dẫn tên file/commit cụ thể). — ✅ đủ 3 thành viên: Vỹ, Chủ, Huy
 - [ ] **Nộp LMS:** Tự dán link repo fork `https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management` vào **Lab Submission Day 25** trên LMS trước hạn. — ⏳ cả 3 người, sau khi merge bản cuối
 
 ---
@@ -45,8 +45,8 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [x] **Bảng RACI 5–6 dòng (10đ):** Gồm các việc của dự án và **bắt buộc có 2 dòng**: `Tạm dừng hệ thống` và `Xin quyết định dùng chính thức`. — *Huy soạn, đã chốt*
    - [x] Tự kiểm RACI: mỗi dòng **đúng 1 A** (A phải là người, AI không bao giờ là A), **ít nhất 1 R**; việc nội bộ thì R & A thuộc team; quyết định bên ngoài thì stakeholder làm A (ghi rõ cần xác nhận); phân biệt rõ C (hỏi trước) và I (báo sau). — *Huy soạn, đã chốt*
 3. **Điều phối Bài 4 & Chốt repo:**
-   - [ ] Dẫn dắt thảo luận 10 phút khi nhóm so điểm Team Health, chọn chỗ lệch lớn nhất và thống nhất ưu tiên.
-   - [ ] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `master` và báo các thành viên nộp link lên LMS.
+   - [x] Dẫn dắt thảo luận 10 phút khi nhóm so điểm Team Health, chọn chỗ lệch lớn nhất và thống nhất ưu tiên. — *đã tổng hợp đủ điểm 3 người và chốt chỗ lệch lớn nhất trong Bài 4*
+   - [x] Kiểm tra danh sách checklist trong `SUBMISSION.md`, merge các nhánh (nếu chia nhánh), bảo đảm không có `.env`/API key/dữ liệu nhạy cảm, push commit cuối lên `master` và báo các thành viên nộp link lên LMS. — *đã rà đủ 4 bài và TEAM.md, không có secrets; sẵn sàng chờ Huy chạy lại QA cuối và cả nhóm nộp LMS*
 
 ---
 
@@ -60,8 +60,8 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
    - [x] **Chiến lược & Định dạng (5đ):** Ghi rõ mối lo, hành động cụ thể (gắn với mối lo, tránh chung chung) và thời điểm cho từng người ưu tiên. Gói gọn đúng **1 trang** (hoặc xuất 1 ảnh lưu tại `report/team/01-stakeholder.png` và gắn link vào `.md`). — *Huy soạn, đã chốt*
    - [x] Chuyển ngay Top Stakeholder & mối lo chính cho Đỗ Hồng Vỹ (Thành viên 1) làm Bài 2. — *không cần: Bài 1 và Bài 2 viết cùng lúc, đã khớp*
 2. **Chủ trì viết Bài 4 · Team Health & Growth Plan ([`report/team/04-team-health-growth.md`](report/team/04-team-health-growth.md) — 20 điểm):**
-   - [ ] **Hiện trạng (6đ):** Sau khi cả 3 người điền `report/working/04-diem-ca-nhan.md`, tính *Điểm trung bình*, khoảng *Thấp–cao*, và ghi chú quan sát cho cả 4 khía cạnh. — ⏳ *chờ điểm của Vỹ*
-   - [ ] **Chênh lệch & Ưu tiên (4đ):** Ghi rõ khía cạnh lệch nhiều nhất, điều nhóm rút ra sau trao đổi và **2–3 điều cần cải thiện** gắn trực tiếp hiện trạng. — ⏳ *chờ so điểm; 2–3 điều cần cải thiện đã có nháp*
+   - [x] **Hiện trạng (6đ):** Sau khi cả 3 người điền `report/working/04-diem-ca-nhan.md`, tính *Điểm trung bình*, khoảng *Thấp–cao*, và ghi chú quan sát cho cả 4 khía cạnh. — *đã tổng hợp đủ 3 người trong Bài 4*
+   - [x] **Chênh lệch & Ưu tiên (4đ):** Ghi rõ khía cạnh lệch nhiều nhất, điều nhóm rút ra sau trao đổi và **2–3 điều cần cải thiện** gắn trực tiếp hiện trạng. — *đã chốt chỗ lệch lớn nhất (Tinh thần team 3–5) trong Bài 4*
    - [x] **Kế hoạch 30 ngày (5đ):** Ghi bảng việc làm cụ thể trong 30 ngày, *Người phụ trách* rõ ràng và *Dấu hiệu hoàn thành* kiểm tra được. Gói gọn trong **1 trang**. — *Huy soạn, đã chốt*
    - [x] **Năng lực & Hỗ trợ (5đ):** Ghi **1 vai trò & năng lực cần nâng** (chọn đúng trục *Technical / Business / Governance*, cấp hiện tại L1/L2/L3 → mục tiêu & việc học cụ thể) và **1 vị trí cần tuyển hoặc hỗ trợ** kèm lý do gắn nhu cầu team. — *Huy soạn, đã chốt*
 3. **Rà soát chéo Bài 2:**
@@ -117,23 +117,23 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 ## 6. Tình trạng & việc còn thiếu (cập nhật 11/12/2026)
 
-**Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và kế hoạch 30 ngày của Bài 4), đã nằm trên `master`. **Huy đã xong toàn bộ phần của mình.** Các việc dưới đây đang chờ, đánh dấu `[x]` khi xong:
+**Phần chung đã chốt** (README, TEAM.md phần thông tin nhóm, Bài 1, 2, 3 và toàn bộ Bài 4 sau khi có đủ điểm 3 người), đã nằm trên `master`. **Cả 3 thành viên đã hoàn thành phần cá nhân, TEAM.md và đủ 4 bài nhóm.** Chỉ còn các việc xác nhận/QA cuối trước khi nộp LMS:
 
 **Vũ Văn Chủ**
 - [x] Xác nhận dòng điểm Team Health trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
 - [x] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md) cho Chuyên viên PĐT
 - [x] Điền MSSV trong bảng thành viên và mục `VuVanChu-2A202603873` trong [`TEAM.md`](TEAM.md); nội dung đóng góp và khai báo AI đã bổ sung
 - [ ] Xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày
-- [ ] Sau khi có đủ 3 dòng điểm: điền trung bình, khoảng thấp–cao và "chỗ lệch nhiều nhất" vào Bài 4 (hoặc gửi điểm để Huy điền)
+- [x] Đủ 3 dòng điểm và đã tổng hợp trung bình, khoảng thấp–cao, "chỗ lệch nhiều nhất" vào [Bài 4](report/team/04-team-health-growth.md)
 
 **Đỗ Hồng Vỹ**
-- [ ] Điền 1 dòng điểm Team Health vào [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
-- [ ] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md), cho stakeholder chưa ai chọn
-- [ ] Điền MSSV trong bảng thành viên và mục `DoHongVy-MSSV` trong [`TEAM.md`](TEAM.md); thêm dòng khai báo AI nếu có dùng
-- [ ] Xác nhận việc "Đầu vào chốt muộn" được giao cho mình trong kế hoạch 30 ngày
-- [ ] Dẫn 10 phút so điểm Team Health, rồi kiểm tra checklist `SUBMISSION.md` lần cuối
+- [x] Điền 1 dòng điểm Team Health vào [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md) và tổng hợp bảng Hiện trạng vào [Bài 4](report/team/04-team-health-growth.md)
+- [x] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md) (cho Phòng CNTT) và lưu danh sách CP1 cá nhân tại [`report/working/01-stakeholder-goi-y-vy.md`](report/working/01-stakeholder-goi-y-vy.md)
+- [x] Điền MSSV `2A202604107` trong bảng thành viên, mục `DoHongVy-2A202604107` và dòng khai báo AI trong [`TEAM.md`](TEAM.md)
+- [x] Xác nhận việc "Đầu vào chốt muộn" được giao cho mình trong kế hoạch 30 ngày
+- [x] Tổng hợp so điểm Team Health, kiểm tra checklist `SUBMISSION.md` và đẩy bản chốt lên `master`
 
 **Cả nhóm**
-- [x] Chốt đề tài *chatbot học vụ* và phần chung (README, Bài 1–3, kế hoạch Bài 4), ngày 11/12/2026
-- [ ] Huy chạy lại [`report/working/qa-checklist-huy.md`](report/working/qa-checklist-huy.md) khi các mục trên xong (còn 2 mục: Bài 4 và TEAM.md)
+- [x] Chốt đề tài *chatbot học vụ* và hoàn thiện đủ 4 bài nhóm + `TEAM.md`, ngày 11/12/2026
+- [ ] Huy chạy lại [`report/working/qa-checklist-huy.md`](report/working/qa-checklist-huy.md) lần cuối cho Bài 4 và `TEAM.md`
 - [ ] Mỗi người tự nộp link repo trên LMS trước 23:59 (UTC+7)

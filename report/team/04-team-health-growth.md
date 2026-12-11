@@ -1,19 +1,17 @@
 # Bài 4 · Team Health & Growth Plan
 
 > Nộp kế hoạch 1 trang. Mỗi người chấm 1–5; nhóm so điểm và bàn chỗ lệch lớn nhất. Dùng [phiếu nháp](../working/04-diem-ca-nhan.md) nếu cần.
->
-> ⚠️ **Chờ điểm của Đỗ Hồng Vỹ** trong [04-diem-ca-nhan.md](../working/04-diem-ca-nhan.md). Khi có đủ 3 người, cập nhật cột điểm, trung bình, khoảng thấp–cao và dòng "chỗ lệch nhiều nhất". Phần kế hoạch bên dưới viết từ quan sát chung của buổi lab, chỉnh lại nếu chỗ lệch thực tế khác.
 
 ## Hiện trạng
 
 | Khía cạnh | Điểm từng người (Vỹ, Chủ, Huy) | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | --- | --- | --- |
-| Chất lượng AI | [?], 3, 3 | [tính] | [tính] | Demo trả lời được nhưng chưa có bộ kiểm thử do Phòng Đào tạo duyệt, nên chưa đo được |
-| Tiến độ | [?], 3, 3 | [tính] | [tính] | Chia file theo người nên làm song song được; đề tài dự án chốt muộn làm chậm các bài phía sau |
-| Tinh thần team | [?], 3, 4 | [tính] | [tính] | Phân công rõ trong TASK.md, trao đổi nhanh |
-| Tốc độ ra sản phẩm | [?], 2, 3 | [tính] | [tính] | Bài 2 phải chờ Bài 1; chatbot chưa có đường đưa bản sửa tới người dùng thật |
+| Chất lượng AI | 2, 3, 3 | 2,7 | 2–3 | Demo trả lời được nhưng chưa có bộ kiểm thử do Phòng Đào tạo duyệt, nên chưa có số đo thật để xin pilot |
+| Tiến độ | 3, 3, 3 | 3,0 | 3–3 | Chia file theo người nên làm song song được; đề tài và đầu vào cá nhân chốt muộn làm chậm các bước sau |
+| Tinh thần team | 5, 3, 4 | 4,0 | 3–5 | Phân công rõ trong TASK.md, phối hợp nhanh trên GitHub nhưng ít trao đổi trực tiếp |
+| Tốc độ ra sản phẩm | 2, 2, 3 | 2,3 | 2–3 | Điểm trung bình thấp nhất: chưa có người tích hợp lên cổng sinh viên và chưa có quy trình đưa bản sửa tới người dùng thật |
 
-**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** [điền sau khi so điểm: khía cạnh có khoảng thấp–cao rộng nhất, lý do mỗi người chấm khác nhau, và điều nhóm thống nhất sau 10 phút trao đổi]
+**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** *Tinh thần team* lệch nhiều nhất (3–5, chênh 2 điểm): Vỹ (5) và Huy (4) đánh giá cao việc chia việc minh bạch và hỗ trợ nhanh trên GitHub, còn Chủ (3) cho rằng làm việc bất đồng bộ nên chưa đủ căn cứ đánh giá đầy đủ tinh thần cả nhóm. Nhóm rút ra cần họp đồng bộ ngắn 15 phút mỗi tuần để chốt đầu vào đang chờ và nắm tình hình của nhau, đồng thời ưu tiên xử lý hai khía cạnh có điểm trung bình thấp nhất là *Tốc độ ra sản phẩm* (2,3) và *Chất lượng AI* (2,7).
 
 ## Kế hoạch 30 ngày
 
