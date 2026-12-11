@@ -135,5 +135,5 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 
 **Cả nhóm**
 - [x] Chốt đề tài *chatbot học vụ* và hoàn thiện đủ 4 bài nhóm + `TEAM.md`, ngày 11/12/2026
-- [ ] Huy chạy lại [`report/working/qa-checklist-huy.md`](report/working/qa-checklist-huy.md) lần cuối cho Bài 4 và `TEAM.md`
+- [x] Huy chạy lại [`report/working/qa-checklist-huy.md`](report/working/qa-checklist-huy.md) lần cuối cho Bài 4 và `TEAM.md`
 - [ ] Mỗi người tự nộp link repo trên LMS trước 23:59 (UTC+7)

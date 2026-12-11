@@ -34,12 +34,12 @@ Tên vai trò phải giống nhau ở cả 4 bài (dùng đúng chữ trong Bài
 - [x] Bài 1: 1 trang hoặc 1 ảnh `report/team/01-stakeholder.png` có link
 - [x] Bài 2: pitch chính ≤ nửa trang
 - [x] Bài 3: 1 trang hoặc 1 slide (sơ đồ Mermaid hiển thị được trên GitHub)
-- [ ] Bài 4: 1 trang, có điểm của đủ 3 người trong `04-diem-ca-nhan.md`
+- [x] Bài 4: 1 trang, có điểm của đủ 3 người trong `04-diem-ca-nhan.md`
 
 ## 4. Hoàn thiện chung
 
 - [x] README "Chuẩn bị dự án" đã điền; bối cảnh giả định ở Bài 3 đã sửa theo đề tài nhóm chốt
-- [ ] TEAM.md: đủ MSSV, bảng Sử dụng AI, 3 mục INDIVIDUAL
+- [x] TEAM.md: đủ MSSV, bảng Sử dụng AI, 3 mục INDIVIDUAL
 - [x] Không có `.env`, API key, dữ liệu cá nhân thật
 - [x] Không có số liệu bịa: số nào chưa đo phải ghi là giả định kèm cách đo
 
@@ -48,3 +48,12 @@ Tên vai trò phải giống nhau ở cả 4 bài (dùng đúng chữ trong Bài
 - Bài 1–3 và README đã khớp vai trò theo bảng mục 1. Pitch chính khoảng 245 từ (dưới nửa trang). RACI 6 dòng, đạt cả 5 luật.
 - Không tìm thấy `.env`, key, token hay dữ liệu cá nhân thật trong repo.
 - **Còn mở:** điểm Team Health của Vỹ và Chủ, nên Bài 4 chưa có trung bình, khoảng thấp–cao và chỗ lệch. TEAM.md còn thiếu MSSV và mục INDIVIDUAL của Vỹ và Chủ. Hai người cần xác nhận việc được giao trong kế hoạch 30 ngày. Đề tài và phần chung đã chốt ngày 11/12/2026.
+
+## Kết quả rà lần 2 · bản cuối (11/12/2026)
+
+- Bài 4 có đủ điểm của 3 người. Đã kiểm tra lại phép tính: trung bình 2,7 / 3,0 / 4,0 / 2,3, khoảng thấp–cao đúng; *Tinh thần team* (3–5) đúng là chỗ lệch lớn nhất. Kế hoạch 30 ngày và năng lực/vị trí cần hỗ trợ khớp Bài 3.
+- TEAM.md có đủ MSSV của 3 người, 3 dòng khai báo AI và 3 mục INDIVIDUAL.
+- Danh sách stakeholder cá nhân của Vỹ và Chủ khớp Bài 1; pitch cá nhân của 3 người chọn 3 stakeholder khác nhau, đều khác stakeholder chính.
+- Không có `.env`, key, token trong repo.
+- **Còn mở:** Chủ chưa tick xác nhận việc "Bản sửa chậm tới người dùng" (không ảnh hưởng điểm); mỗi người tự nộp link trên LMS.
+
