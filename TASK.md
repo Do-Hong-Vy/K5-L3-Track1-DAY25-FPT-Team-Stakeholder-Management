@@ -13,7 +13,7 @@
 | Thành viên | Họ và tên / MSSV | Vai trò | File phụ trách chính (Owner) | Trọng số | Rà soát chéo |
 | :--- | :--- | :--- | :--- | :---: | :--- |
 | **Thành viên 1** | **Đỗ Hồng Vỹ** *(điền MSSV)* | **Trưởng nhóm** · Điều phối & Pitch/RACI | `README.md` (mục Chuẩn bị dự án)<br>`TEAM.md` (thông tin chung & chốt cuối)<br>`report/team/02-pitch-raci.md` (**Bài 2**) | 25đ + Điều phối | Rà soát tổng thể & `SUBMISSION.md` |
-| **Thành viên 2** | **Vũ Văn Chủ** *(điền MSSV)* | **Stakeholder & Team Health** | `report/team/01-stakeholder.md` (**Bài 1**)<br>`report/team/04-team-health-growth.md` (**Bài 4**) | 20đ + 20đ | Rà soát `02-pitch-raci.md` (luật RACI) |
+| **Thành viên 2** | **Vũ Văn Chủ** · 2A202603873 | **Stakeholder & Team Health** | `report/team/01-stakeholder.md` (**Bài 1**)<br>`report/team/04-team-health-growth.md` (**Bài 4**) | 20đ + 20đ | Rà soát `02-pitch-raci.md` (luật RACI) |
 | **Thành viên 3** | **Đào Quang Huy** · 2A202603642 | **Kiến trúc AI Team & QA đồng bộ** | `report/team/03-ai-team.md` (**Bài 3**)<br>Hỗ trợ góc nhìn Kỹ thuật/Bảo mật cho Bài 1 | 25đ + QA | Rà soát logic xuyên suốt Bài 1, 2, 4 theo `RUBRIC.md` |
 
 ---
@@ -26,7 +26,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 - [ ] **CP1 cá nhân:** Mỗi người tự liệt kê ít nhất **6 stakeholder** (gồm người quyết định/dừng, người dùng, nguồn dữ liệu, người bị tác động, kỹ thuật, bảo mật) gửi cho Vũ Văn Chủ (Thành viên 2) tổng hợp. — ✅ Huy · Chủ có danh sách nháp · ⏳ Vỹ
 - [ ] **CP2 cá nhân ([`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md)):** Mỗi người viết **1 pitch 3 câu** cho một stakeholder *khác* stakeholder chính của bài nhóm. — ✅ Huy, Chủ · ⏳ Vỹ
 - [ ] **CP4 cá nhân ([`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)):** Mỗi người tự chấm **1–5 điểm** cho đủ 4 khía cạnh (*Chất lượng AI, Tiến độ, Tinh thần team, Tốc độ ra sản phẩm*) kèm ghi chú quan sát. — ✅ Huy · Chủ có điểm đề xuất chờ xác nhận · ⏳ Vỹ
-- [ ] **Cập nhật [`TEAM.md`](TEAM.md):** Điền đúng Họ tên, MSSV, Vai trò, Phân công; khai báo công cụ AI đã dùng (nếu có) ở bảng **Sử dụng AI**; viết đầy đủ mục **`INDIVIDUAL · Đóng góp cá nhân`** (theo mẫu `HoVaTenKhongDau-MSSV`, dẫn tên file/commit cụ thể). — ✅ Huy · ⏳ Vỹ, Chủ (MSSV + mục INDIVIDUAL + dòng khai báo AI)
+- [ ] **Cập nhật [`TEAM.md`](TEAM.md):** Điền đúng Họ tên, MSSV, Vai trò, Phân công; khai báo công cụ AI đã dùng (nếu có) ở bảng **Sử dụng AI**; viết đầy đủ mục **`INDIVIDUAL · Đóng góp cá nhân`** (theo mẫu `HoVaTenKhongDau-MSSV`, dẫn tên file/commit cụ thể). — ✅ Huy, Chủ · ⏳ Vỹ
 - [ ] **Nộp LMS:** Tự dán link repo fork `https://github.com/Do-Hong-Vy/K5-L3-Track1-DAY25-FPT-Team-Stakeholder-Management` vào **Lab Submission Day 25** trên LMS trước hạn. — ⏳ cả 3 người, sau khi merge bản cuối
 
 ---
@@ -122,7 +122,7 @@ Mỗi thành viên đều phải làm 5 đầu việc sau để đủ dữ liệ
 **Vũ Văn Chủ**
 - [ ] Xác nhận dòng điểm Team Health đề xuất trong [`report/working/04-diem-ca-nhan.md`](report/working/04-diem-ca-nhan.md)
 - [x] Viết 1 pitch 3 câu vào [`report/working/02-pitch-ca-nhan.md`](report/working/02-pitch-ca-nhan.md) cho Chuyên viên PĐT
-- [ ] Điền MSSV trong bảng thành viên và tiêu đề mục `VuVanChu-MSSV` trong [`TEAM.md`](TEAM.md); nội dung đóng góp và khai báo AI đã bổ sung
+- [x] Điền MSSV trong bảng thành viên và mục `VuVanChu-2A202603873` trong [`TEAM.md`](TEAM.md); nội dung đóng góp và khai báo AI đã bổ sung
 - [ ] Xác nhận việc "Bản sửa chậm tới người dùng" được giao cho mình trong kế hoạch 30 ngày
 - [ ] Sau khi có đủ 3 dòng điểm: điền trung bình, khoảng thấp–cao và "chỗ lệch nhiều nhất" vào Bài 4 (hoặc gửi điểm để Huy điền)
 

@@ -10,7 +10,7 @@
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
 | 1 | Đỗ Hồng Vỹ | [điền] | Trưởng nhóm | Setup dự án, điều phối nhóm, chủ trì Bài 2 (Pitch & RACI), chốt nộp bài |
-| 2 | Vũ Văn Chủ | [điền] | Thành viên | Chủ trì Bài 1 (Stakeholder) & Bài 4 (Team Health & Growth Plan), rà soát Bài 2 |
+| 2 | Vũ Văn Chủ | 2A202603873 | Thành viên | Chủ trì Bài 1 (Stakeholder) & Bài 4 (Team Health & Growth Plan), rà soát Bài 2 |
 | 3 | Đào Quang Huy | 2A202603642 | Thành viên | Chủ trì Bài 3 (Thiết kế AI team), hỗ trợ Bài 1 (kỹ thuật/bảo mật), QA toàn bài |
 
 ## Sử dụng AI
@@ -33,7 +33,7 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
 - Điều đã học hoặc cách áp dụng vào dự án [điền]
 
-### VuVanChu-[MSSV]
+### VuVanChu-2A202603873
 
 - Công việc: phụ trách Bài 1 và Bài 4; chuẩn bị danh sách stakeholder, pitch cá nhân và điểm Team Health đề xuất; rà soát RACI Bài 2 theo rubric. Điểm cá nhân cần Chủ xác nhận; phần tổng hợp Bài 4 chờ đủ điểm và trao đổi nhóm.
 - Bằng chứng: [danh sách stakeholder và rà RACI](report/working/01-stakeholder-goi-y-chu.md), [pitch cá nhân](report/working/02-pitch-ca-nhan.md), [điểm Team Health](report/working/04-diem-ca-nhan.md).
