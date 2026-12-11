@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | FPT |
+| Dự án và việc AI hỗ trợ | Chatbot học vụ: AI trả lời câu hỏi của sinh viên về quy chế, học phí, đăng ký môn dựa trên tài liệu công khai của Phòng Đào tạo, mỗi câu trả lời có trích dẫn; câu hỏi về hồ sơ cá nhân được chuyển cho chuyên viên. |
+| Người dùng trực tiếp và người có quyền quyết định | Người dùng: sinh viên (hỏi) và chuyên viên Phòng Đào tạo (nhận câu hỏi được chuyển, duyệt đáp án). Quyết định: Trưởng Phòng Đào tạo duyệt pilot và dùng chính thức; bộ phận bảo mật và Phòng CNTT có quyền chặn kết nối dữ liệu và tích hợp cổng sinh viên. |
+| Giai đoạn hiện tại | Thử nghiệm: có demo nội bộ trên tài liệu quy chế công khai, chưa mở cho sinh viên thật. **Chưa có số liệu đã đo.** Giả định cần xác minh: phần lớn câu hỏi gửi Phòng Đào tạo là câu lặp lại; cách xác minh là phân loại một mẫu câu hỏi từ hộp thư/hotline (khi được phép). |
+| Vấn đề cần xử lý tiếp | Chưa có người nghiệp vụ duyệt "đáp án đúng", nên chưa có bộ kiểm thử và chưa đo được chất lượng; cần Trưởng Phòng Đào tạo duyệt phạm vi pilot và cử một chuyên viên duyệt đáp án. |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
